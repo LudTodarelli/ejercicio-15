@@ -14,6 +14,11 @@ let clientes = ["Ana", "Carlos", "VIP", "Sofía", "Juan"];
 
 let contadorClientes = 0;
 
+clientes[0] ="VIP";
+clientes[2] = "Ana";
+
+console.log(clientes);
+
 for (let i = 0; i < clientes.length; i++) {
     let cliente = clientes[i];
     if (cliente === "VIP") {

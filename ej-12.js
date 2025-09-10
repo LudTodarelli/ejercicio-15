@@ -21,8 +21,8 @@ console.log(dividida);
 
 let palabra;
 
-palabrasCortas = [];
-palabrasLargas = [];
+let palabrasCortas = [];
+let palabrasLargas = [];
 
 
 for (let i = 0; i < dividida.length; i++) {
@@ -36,5 +36,6 @@ for (let i = 0; i < dividida.length; i++) {
 
 
 }
-
+console.log(dividida[1]);
 console.log(palabrasLargas);
+console.log(palabrasCortas);
